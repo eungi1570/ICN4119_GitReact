@@ -9,15 +9,15 @@ const HomePage = () => {
     },
     {
       title: "프로젝트",
-      description: "제가 만든 프로젝트들 입니다.",
+      description: "이은기가 만든 프로젝트들 입니다.",
     },
     {
       title: "연락처",
       description: "저에게 연락하는 방법입니다.",
     },
     {
-      title: "여러분이 원하는",
-      description: "항목을 새로 만들어 보세요.",
+      title: "계산기",
+      description: "React로 구현한 실시간 계산기입니다.",
     },
   ];
 

@@ -9,6 +9,7 @@ const LoginPage = ({ onLogin }) => {
     e.preventDefault();
     if (onLogin(username, password)) {
       setError('');
+      alert('환영합니다, 관리자님!'); // 추가 요소: 로그인 성공 알림창
     } else {
       setError('아이디 또는 비밀번호가 올바르지 않습니다.');
     }

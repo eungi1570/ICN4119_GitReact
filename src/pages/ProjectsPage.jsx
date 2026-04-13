@@ -9,12 +9,13 @@ import sampleImage from "../assets/calcu.png";
 const ProjectsPage = () => {
   const projects = [
     {
-      title: "나의 프로젝트1",
+      // 내용만 아래 내용으로 수정
+      title: "2021111649 이은기 계산기",
       description: "React를 사용하여 만든 계산기 애플리케이션",
       image: sampleImage,
     },
     {
-      title: "나의 프로젝트2",
+      title: "나의 ㅋ프로젝트2",
       description: "캡스톤 프로젝트에서의 딥러닝 기반 영상 분류 시스템",
     },
     {
